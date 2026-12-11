@@ -1,0 +1,11 @@
+name = "deriv-cloud-bot"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+# Set these in Cloudflare or replace with your Deriv OAuth app's public client ID.
+DERIV_CLIENT_ID = "YOUR_DERIV_CLIENT_ID"
